@@ -1,0 +1,15 @@
+# Routes
+# Home page — list all books
+GET     /               controllers.BookController.index()
+
+# Add book form
+GET     /books/add      controllers.BookController.addForm()
+
+# Create book (form submission)
+POST    /books          controllers.BookController.create()
+
+# Book detail page
+GET     /books/:id      controllers.BookController.show(id: Long)
+
+# Assets (CSS, fonts, images)
+GET     /assets/*file   controllers.Assets.versioned(path="/public", file: Asset)
