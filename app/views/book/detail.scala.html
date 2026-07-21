@@ -1,0 +1,35 @@
+@(book: models.Book)
+
+@main(book.title) {
+  <div class="detail-container">
+    <div class="detail-hero">
+      <div class="detail-cover">
+        <span class="detail-cover-icon">&#128213;</span>
+      </div>
+      <div class="detail-head">
+        <h2 class="detail-title">@book.title</h2>
+        <p class="detail-author">by @book.author</p>
+      </div>
+    </div>
+
+    <div class="detail-meta-grid">
+      <div class="meta-card">
+        <span class="meta-label">ISBN</span>
+        <span class="meta-value meta-value--mono">@book.isbn</span>
+      </div>
+      <div class="meta-card">
+        <span class="meta-label">Publication Year</span>
+        <span class="meta-value meta-value--mono">@book.publicationYear</span>
+      </div>
+      <div class="meta-card">
+        <span class="meta-label">Catalog ID</span>
+        <span class="meta-value meta-value--mono">#@book.id.get</span>
+      </div>
+    </div>
+
+    <div class="detail-actions">
+      <a href="/" class="btn btn--ghost">&larr; Back to Catalog</a>
+      <a href="/books/add" class="btn btn--primary">Add Another Book</a>
+    </div>
+  </div>
+}

@@ -1,0 +1,89 @@
+@(bookForm: play.api.data.Form[controllers.BookFormData])(implicit request: play.api.mvc.RequestHeader, messages: play.api.i18n.Messages)
+
+@main("Add Book") {
+  <div class="form-container">
+    <p class="form-intro">Fill in the details below to add a new book to the catalog.</p>
+
+    @if(bookForm.hasGlobalErrors) {
+      <div class="alert alert--error">
+        @bookForm.globalError.map(_.format).getOrElse("Please correct the errors below.")
+      </div>
+    }
+
+    <form action="@routes.BookController.create()" method="POST" class="book-form">
+      <fieldset class="form-field">
+        <label for="title" class="form-label">Title</label>
+        <input
+          type="text"
+          id="title"
+          name="title"
+          class="form-input @if(bookForm("title").hasErrors){form-input--error}"
+          value="@bookForm("title").value.getOrElse("")"
+          placeholder="e.g. The Catcher in the Rye"
+          maxlength="255"
+          required
+        >
+        @bookForm("title").error.map { err =>
+          <span class="form-error">@err.format</span>
+        }
+      </fieldset>
+
+      <fieldset class="form-field">
+        <label for="author" class="form-label">Author</label>
+        <input
+          type="text"
+          id="author"
+          name="author"
+          class="form-input @if(bookForm("author").hasErrors){form-input--error}"
+          value="@bookForm("author").value.getOrElse("")"
+          placeholder="e.g. J.D. Salinger"
+          maxlength="255"
+          required
+        >
+        @bookForm("author").error.map { err =>
+          <span class="form-error">@err.format</span>
+        }
+      </fieldset>
+
+      <fieldset class="form-field">
+        <label for="isbn" class="form-label">ISBN</label>
+        <input
+          type="text"
+          id="isbn"
+          name="isbn"
+          class="form-input form-input--mono @if(bookForm("isbn").hasErrors){form-input--error}"
+          value="@bookForm("isbn").value.getOrElse("")"
+          placeholder="e.g. 9780316769488"
+          maxlength="20"
+          required
+        >
+        @bookForm("isbn").error.map { err =>
+          <span class="form-error">@err.format</span>
+        }
+      </fieldset>
+
+      <fieldset class="form-field">
+        <label for="publicationYear" class="form-label">Publication Year</label>
+        <input
+          type="number"
+          id="publicationYear"
+          name="publicationYear"
+          class="form-input form-input--mono @if(bookForm("publicationYear").hasErrors){form-input--error}"
+          value="@bookForm("publicationYear").value.getOrElse("")"
+          placeholder="e.g. 1951"
+          min="1000"
+          max="2025"
+          required
+        >
+        @bookForm("publicationYear").error.map { err =>
+          <span class="form-error">@err.format</span>
+        }
+      </fieldset>
+
+      <div class="form-actions">
+        <a href="/" class="btn btn--ghost">Cancel</a>
+        <button type="submit" class="btn btn--primary">Add Book</button>
+      </div>
+    </form>
+  </div>
+}

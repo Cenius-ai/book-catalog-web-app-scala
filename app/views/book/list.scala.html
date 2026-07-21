@@ -1,0 +1,30 @@
+@(books: Seq[models.Book])
+
+@main("All Books") {
+  @if(books.isEmpty) {
+    <div class="empty-state">
+      <div class="empty-state-icon">&#128214;</div>
+      <h2 class="empty-state-title">No books yet</h2>
+      <p class="empty-state-text">Get started by adding your first book to the catalog.</p>
+      <a href="/books/add" class="btn btn--primary">Add a Book</a>
+    </div>
+  } else {
+    <div class="book-grid">
+      @for(book <- books) {
+        <a href="@routes.BookController.show(book.id.get)" class="book-card">
+          <div class="book-card-cover">
+            <span class="book-card-icon">&#128213;</span>
+          </div>
+          <div class="book-card-body">
+            <h2 class="book-card-title">@book.title</h2>
+            <p class="book-card-author">@book.author</p>
+            <div class="book-card-meta">
+              <span class="book-card-year">@book.publicationYear</span>
+              <span class="book-card-isbn">@book.isbn</span>
+            </div>
+          </div>
+        </a>
+      }
+    </div>
+  }
+}
