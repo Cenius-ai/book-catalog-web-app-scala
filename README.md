@@ -76,7 +76,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Scala application, delivered as a complete, runnable project (100 files). Top-level layout: `app/`, `conf/`, `data/`, `project/`, `public/`, `test/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
+Scala application, delivered as a complete, runnable project (87 files). Top-level layout: `app/`, `conf/`, `data/`, `project/`, `public/`, `test/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
