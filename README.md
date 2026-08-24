@@ -1,6 +1,7 @@
 # Book Catalog Web App — production-ready Scala book web application starter
 
-**Book Catalog Web App** is a free, open-source book web application built with Scala. A self-contained web application built with Scala and Play Framework, featuring server-rendered Twirl HTML pages. Run it locally, deploy it as a self-hosted web application, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/book-catalog-web-app?ref=gh&utm_campaign=book-catalog-web-app-scala) to make it your own — the whole application (code, design, seeded demo data) ships in this repository under the Apache-2.0 license.
+Need a self-hosted web application? **Book Catalog Web App** is the open-source answer: a Scala project you can clone, run, and own. A self-contained web application built with Scala and Play Framework, featuring server-rendered Twirl HTML pages. Every Book Catalog Web App line of code is here — no stripped demo, no paywalled features. Apache-2.0-licensed; [remix Book Catalog Web App on cenius.ai](https://cenius.ai/marketplace/p/book-catalog-web-app?ref=gh&utm_campaign=book-catalog-web-app-scala) for a bespoke custom version.
+
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) ![Stack](https://img.shields.io/badge/Stack-Scala-3b82f6) [![Built with cenius.ai](https://img.shields.io/badge/Built%20with-cenius.ai-8b5cf6)](https://cenius.ai)
 
@@ -16,25 +17,11 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ![Book Catalog Web App demo — book web application built with Scala](.github/media/hero_flagship.gif)
 
-▶ **[Watch the full demo video](https://cenius.ai/marketplace/p/book-catalog-web-app?ref=gh&utm_campaign=book-catalog-web-app-scala)** — the complete walkthrough, playing on the project's cenius.ai page · [MP4 file](.github/media/demo.mp4)
+📽 **[Watch the walkthrough](https://cenius.ai/marketplace/p/book-catalog-web-app?ref=gh&utm_campaign=book-catalog-web-app-scala)** — plays on cenius.ai · [MP4 file](.github/media/demo.mp4)
 
 ## Screenshots
 
 <img src=".github/media/shot-1.png" width="32%" alt="Book Catalog Web App web application screenshot 1"/> <img src=".github/media/shot-2.png" width="32%" alt="Book Catalog Web App web application screenshot 2"/> <img src=".github/media/shot-3.png" width="32%" alt="Book Catalog Web App web application screenshot 3"/>
-
-## Features
-
-- View Book List
-- Add New Book
-- View Book Detail
-
-## Quick start
-
-```bash
-./install.sh   # installs dependencies + seeds demo data
-```
-
-See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Usage guide
 
@@ -74,31 +61,45 @@ Submit the add‑book form with `title` and `author` parameters (URL‑encoded):
 
 _Full guide: [`USAGE.md`](USAGE.md)_
 
+## Features
+
+- View Book List
+- Add New Book
+- View Book Detail
+
+## Quick start
+
+```bash
+./install.sh   # installs dependencies + seeds demo data
+```
+
+See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
+
 ## Architecture
 
-Scala application, delivered as a complete, runnable project (87 files). Top-level layout: `app/`, `conf/`, `data/`, `project/`, `public/`, `test/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
+A self-contained Scala project (87 files): top-level directories include `app/`, `conf/`, `data/`, `project/`, `public/`, `test/`. The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
 ### What does it take to self-host Book Catalog Web App?
 
-`git clone` + `./install.sh` gets you a running instance — the install script provisions dependencies and demo data. Full steps live in [`INSTALL.md`](INSTALL.md); nothing external is needed to try it.
+It runs entirely on your own machine. Clone, run `./install.sh`, and follow [`INSTALL.md`](INSTALL.md) — the whole stack is in this repo, no external dependencies required.
 
-### Is Book Catalog Web App free for commercial use?
+### How is Book Catalog Web App built technically?
 
-It is. Apache-2.0 licensing means you can build a product on it, sell it, or use it inside a company with no fees. Details: [LICENSE](LICENSE).
+Scala end-to-end. Every file you need to run the app is here in this repository — code, configuration, seed data. Highlights include add New Book.
 
 ### Is white-labeling Book Catalog Web App allowed?
 
 Yes. You can edit the source directly under the MIT license, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/book-catalog-web-app?ref=gh&utm_campaign=book-catalog-web-app-scala) — the platform route grants full rebrand and relicense rights over your derivative.
 
-### Can I change Book Catalog Web App without writing code?
+### Can I build a business on Book Catalog Web App?
 
-Describe what you want changed on [cenius.ai](https://cenius.ai/marketplace/p/book-catalog-web-app?ref=gh&utm_campaign=book-catalog-web-app-scala) — no code editing needed; the platform produces a fresh build you can download and deploy.
+It is. Apache-2.0 licensing means you can build a product on it, sell it, or use it inside a company with no fees. Details: [LICENSE](LICENSE).
 
-### What powers Book Catalog Web App under the hood?
+### Can non-developers customise Book Catalog Web App?
 
-Scala. The full source in this repository is exactly what the app runs. Highlights include add New Book.
+The easiest route: [visit the project on cenius.ai](https://cenius.ai/marketplace/p/book-catalog-web-app?ref=gh&utm_campaign=book-catalog-web-app-scala), tell the platform what to change, and collect the updated build. No source-editing needed.
 
 ## License & rebranding
 
