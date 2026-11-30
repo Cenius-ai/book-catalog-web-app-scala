@@ -77,7 +77,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-A self-contained Scala project (87 files): top-level directories include `app/`, `conf/`, `data/`, `project/`, `public/`, `test/`. The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. Full setup details: [`INSTALL.md`](INSTALL.md).
+A self-contained Scala project (33 files): top-level directories include `app/`, `conf/`, `data/`, `project/`, `public/`, `test/`. The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
